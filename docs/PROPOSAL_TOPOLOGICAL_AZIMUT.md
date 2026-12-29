@@ -26,8 +26,9 @@ $$
 
 The two coordinates of the system are then:
 
+
 $$
-M = \frac{A_{k^*}}{A_N} \in [0,1], \qquad C = \frac{k^* + 1}{N} \in [0,1]
+M = \frac{A_{k^*}}{A_N} \in \lbrack0,1\rbrack, \qquad C = \frac{k^* + 1}{N} \in \lbrack0,1\rbrack
 $$
 
 $M$ measures *how much* of the total inertia has been absorbed at equilibrium; $C$ measures *where* that equilibrium sits in the temporal axis.
@@ -38,7 +39,7 @@ Let $y_\alpha(x) = f_{base}(x) + \alpha \cdot g_{pert}(x)$ be a perturbed system
 
 $$
 v(\alpha) = \sqrt{\left(\frac{dM}{d\alpha}\right)^2 + \left(\frac{dC}{d\alpha}\right)^2}, \qquad
-\theta(\alpha) = \operatorname{atan2}\!\left(\frac{dC}{d\alpha},\, \frac{dM}{d\alpha}\right)
+\theta(\alpha) = \text{atan2}\!\left(\frac{dC}{d\alpha},\, \frac{dM}{d\alpha}\right)
 $$
 
 The azimuth $\theta$ is the *direction* in which the system responds to perturbation. It is the central object of this work.
@@ -48,6 +49,7 @@ The azimuth $\theta$ is the *direction* in which the system responds to perturba
 Empirically, two physically distinct perturbations — efficiency ($\alpha \log x$) and degradation ($\alpha / x$) — produce azimuths that are **anti-parallel** ($\Delta\theta \approx 180^\circ$), invariant across base systems. This suggests the Meridian Operator defines a **one-dimensional axis of topological sign**: a system either optimizes ($\theta \approx 0^\circ$) or degrades ($\theta \approx 180^\circ$), and the velocity $v(\alpha)$ spikes precisely at the **phase transitions** between stability plateaus.
 
 This finding opens the door to **four new lines of research** with direct applications in digital health, predictive maintenance, and artificial intelligence. The scientific community and industrial partners are invited to collaborate in the development of these *papers*.
+
 ---
 
 ## 2. Theoretical Foundations: The Three Laws of the Azimuth
