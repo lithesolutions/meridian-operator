@@ -28,7 +28,7 @@ The two coordinates of the system are then:
 
 
 $$
-M = \frac{A_{k^*}}{A_N} \in \lbrack0,1\rbrack, \qquad C = \frac{k^* + 1}{N} \in \lbrack0,1\rbrack
+M = \frac{A_{k^\ast}}{A_N} \in \lbrack0,1\rbrack, \qquad C = \frac{k^\ast + 1}{N} \in \lbrack0,1\rbrack
 $$
 
 $M$ measures *how much* of the total inertia has been absorbed at equilibrium; $C$ measures *where* that equilibrium sits in the temporal axis.
