@@ -39,7 +39,7 @@ Let $y_\alpha(x) = f_{base}(x) + \alpha \cdot g_{pert}(x)$ be a perturbed system
 
 $$
 v(\alpha) = \sqrt{\left(\frac{dM}{d\alpha}\right)^2 + \left(\frac{dC}{d\alpha}\right)^2}, \qquad
-\theta(\alpha) = \text{atan2}\!\left(\frac{dC}{d\alpha},\, \frac{dM}{d\alpha}\right)
+\theta(\alpha) = \text{atan2}\left(\frac{dC}{d\alpha},\, \frac{dM}{d\alpha}\right)
 $$
 
 The azimuth $\theta$ is the *direction* in which the system responds to perturbation. It is the central object of this work.
