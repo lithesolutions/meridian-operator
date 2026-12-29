@@ -17,6 +17,8 @@ The **Meridian Operator** analyzes the balance of second-order inertias in a dat
 *   **Mathematically Transparent:** Proven breakdown point of 0.5 (immune to 50% outliers) and satisfies Markov-type concentration inequalities.
 *   **Domain Agnostic:** Works on numerical time series (vibrations, weather, finance) and linguistic sequences (stylometry).
 
+📄 **[Research Proposals & Papers: The Topological Azimuth](docs/PROPOSAL_TOPOLOGICAL_AZIMUT.md)**
+
 ## 📊 Undeniable Preliminary Validations
 
 The Meridian Operator has been tested across three completely different domains, proving its domain-agnostic nature. *(Note: Original console outputs and graph labels are in Spanish, reflecting real-world validation runs).*
